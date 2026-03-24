@@ -26,7 +26,4 @@ PayFlow-DB/
 - Olist e-commerce dataset  
 - Source: [Olist public dataset](https://www.kaggle.com/olistbr/brazilian-ecommerce)
 
-## How to Use
-1. Clone the repository:
-```bash
-git clone https://github.com/SundayOkpro/PayFlow-DB.git
+
